@@ -72,12 +72,9 @@ const monime = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=monime-app&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monime-app&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=monime-app&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8" alt="GitHub stats"/>
 
 <img src="https://streak-stats.demolab.com?user=monime-app&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=monime-app&bg_color=0f172a&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true" alt="Contribution graph"/>
 
 </div>
 
