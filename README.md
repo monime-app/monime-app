@@ -33,7 +33,7 @@ const monime = {
 ```
 
 - ⚡ I care about **milliseconds**: fast load times, tiny bundles, smooth 60 fps interfaces
-- 🎬 Currently building **monime-player**, a lightweight, high-performance media player
+- 🎬 Currently building **[monime-player](https://github.com/monime-app/monime-player)**, a lightweight, high-performance media player
 - 🌱 Always exploring new tools, runtimes and patterns that make apps feel instant
 - 🤝 Open to collaborating on fast, modern, well-crafted software
 
@@ -59,7 +59,7 @@ const monime = {
 
 | Project | Description | Status |
 | :-- | :-- | :-- |
-| 🎬 **monime-player** | A fast, lightweight, modern media player built for smooth playback | 🟢 In active development |
+| 🎬 **[monime-player](https://github.com/monime-app/monime-player)** | A fast, lightweight, modern media player built for smooth playback | 🟢 In active development |
 | ⚡ *More coming soon* | Performance-first tools and apps | 🧪 Brewing |
 
 ---
