@@ -43,10 +43,6 @@ const monime = {
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=ts,js,html,css,python&theme=dark" alt="Languages"/>
-
 **Frontend & Mobile**
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter&theme=dark" alt="Frontend"/>
