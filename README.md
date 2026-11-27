@@ -39,22 +39,6 @@ const monime = {
 
 ---
 
-### 🛠️ Tech stack
-
-<div align="center">
-
-**Frontend & Mobile**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,flutter&theme=dark" alt="Frontend"/>
-
-**Backend & Tools**
-
-<img src="https://skillicons.dev/icons?i=nodejs,bun,docker,git,github,vscode&theme=dark" alt="Backend and tools"/>
-
-</div>
-
----
-
 ### 🚀 What I'm working on
 
 | Project | Description | Status |
